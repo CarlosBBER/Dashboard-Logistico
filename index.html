@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Logístico</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Dashboard Inteligente de Monitoramento Logístico</h1>
+    </header>
+
+    <section class="cards">
+
+        <div class="card">
+            <span>Total de Entregas</span>
+            <p id="total"></p>
+        </div>
+
+        <div class="card">
+            <span>Entregas Atrasadas</span>
+            <p id="atrasadas"></p>
+        </div>
+
+        <div class="card">
+            <span>% de Atraso</span>
+            <p id="percentual"></p>
+        </div>
+
+        <div class="card">
+            <span>Maior Atraso</span>
+            <p id="maior"></p>
+        </div>
+
+    </section>
+
+    <section class="graficos">
+
+        <div class="grafico">
+            <h2>Atrasos por Transportadora</h2>
+            <canvas id="transportadoraChart"></canvas>
+        </div>
+
+        <div class="grafico">
+            <h2>Atrasos por Região</h2>
+            <canvas id="regiaoChart"></canvas>
+        </div>
+
+    </section>
+
+    <section class="ranking">
+
+        <h2>Ranking dos Maiores Atrasos</h2>
+
+        <canvas id="rankingChart"></canvas>
+
+    </section>
+
+    <section class="tabela">
+
+        <h2>Todas as Entregas</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Transportadora</th>
+                    <th>Região</th>
+                    <th>Atraso</th>
+                </tr>
+            </thead>
+
+            <tbody id="tabelaEntregas"></tbody>
+
+        </table>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
